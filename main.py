@@ -39,3 +39,5 @@ while True:
         print("Invalid choice!")
 def welcome():
     print("Welcome to Student Management System!")
+def display_message():
+    print("New feature branch is working!")
