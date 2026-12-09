@@ -1,0 +1,2 @@
+Student Management System
+Sample project for GitHub practical.
