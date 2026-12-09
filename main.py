@@ -37,3 +37,5 @@ while True:
         break
     else:
         print("Invalid choice!")
+def welcome():
+    print("Welcome to Student Management System!")
